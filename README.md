@@ -3,6 +3,11 @@
 Online detection of AFM tip degradation, one scan line after onset.
 Machine Learning for Microscopy Hackathon 3, Challenge 3.10 (SPM Tip Degradation Detection).
 
+[![Two-minute project video](https://img.youtube.com/vi/RIAvFc-bmN8/maxresdefault.jpg)](https://youtu.be/RIAvFc-bmN8)
+
+*Two-minute project video (click to play on YouTube)*
+
+- **Video:** https://youtu.be/RIAvFc-bmN8
 - **Project page:** https://jongguk.github.io/instrument-status-monitor/
 - **Two-page summary:** [`docs/TeamAhnKen_Challenge3.10_summary.pdf`](docs/TeamAhnKen_Challenge3.10_summary.pdf)
 - **Detector code:** [`code/`](code/) (`tipsentinel.detector:TipSentinelDetector`)

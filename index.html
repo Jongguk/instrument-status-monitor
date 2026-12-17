@@ -82,6 +82,9 @@
 
   section { padding: 104px 0; }
   section.alt { background: var(--wash); }
+  section.video { padding-bottom: 0; }
+  .player { position: relative; width: 100%; max-width: 880px; aspect-ratio: 16 / 9; background: var(--ink); border: 1px solid var(--rule); }
+  .player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .compare { display: grid; grid-template-columns: auto auto 1fr; gap: 36px; align-items: center; margin: 48px 0 24px; }
   .donut { display: flex; gap: 22px; align-items: center; }
   .donut svg { width: 140px; height: 140px; flex: 0 0 auto; }
@@ -206,7 +209,7 @@
   <div class="wrap">
     <a class="mark" href="#top"><i></i><span class="nb">Team AhnKen</span></a>
     <nav aria-label="Sections">
-      <a href="#why">Why</a><a href="#results">Results</a><a href="#how">How</a><a href="#finding">Finding</a><a href="#team">Team</a>
+      <a href="#video">Video</a><a href="#why">Why</a><a href="#results">Results</a><a href="#how">How</a><a href="#finding">Finding</a><a href="#team">Team</a>
     </nav>
   </div>
 </header>
@@ -243,6 +246,21 @@
       </div>
     </div>
   </div>
+
+  <section id="video" class="video">
+    <div class="wrap">
+      <div>
+        <p class="tag">Video</p>
+        <h2>The project in two minutes</h2>
+        <div class="player">
+          <iframe src="https://www.youtube-nocookie.com/embed/RIAvFc-bmN8?rel=0" title="Instrument Status Monitor: two-minute project video"
+                  loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <p class="fine" style="margin-top:12px">Also on YouTube: <a href="https://youtu.be/RIAvFc-bmN8">youtu.be/RIAvFc-bmN8</a></p>
+      </div>
+    </div>
+  </section>
 
   <section id="why">
     <div class="wrap">
